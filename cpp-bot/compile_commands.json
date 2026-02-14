@@ -1,0 +1,72 @@
+[
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/main.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/main.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/main.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/api/api_server.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/api/api_server.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/api/api_server.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/database/database.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/database/database.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/database/database.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/database/async_writer.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/database/async_writer.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/database/async_writer.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/engine/trading_engine.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/engine/trading_engine.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/engine/trading_engine.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/engine/dump_detector.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/engine/dump_detector.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/engine/dump_detector.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/engine/dca_manager.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/engine/dca_manager.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/engine/dca_manager.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/network/polymarket_client.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/network/polymarket_client.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/network/polymarket_client.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/network/native_order_executor.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/network/native_order_executor.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/network/native_order_executor.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/network/websocket_client.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/network/websocket_client.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/network/websocket_client.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/network/ws_server.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/network/ws_server.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/network/ws_server.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/utils/logger.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/utils/logger.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/utils/logger.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/utils/keccak.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/utils/keccak.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/utils/keccak.cpp"
+},
+{
+  "directory": "/home/ec2-user/poly-trader/cpp-bot",
+  "command": "/usr/bin/c++ -DNDEBUG -I/home/ec2-user/poly-trader/cpp-bot/include -O3 -DNDEBUG -Wall -Wextra -O2 -std=gnu++17 -o CMakeFiles/poly-trader-cpp.dir/src/utils/eip712.cpp.o -c /home/ec2-user/poly-trader/cpp-bot/src/utils/eip712.cpp",
+  "file": "/home/ec2-user/poly-trader/cpp-bot/src/utils/eip712.cpp"
+}
+]

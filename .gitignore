@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Prisma
+prisma/migrations/**/migration_lock.toml
+
+# Testing
+coverage/
+
+# PM2
+ecosystem.config.js.bak
+
+# Build artifacts
+cpp-bot/build/
+cpp-bot-tmp/
+cpp-bot-eth/
+
+# Agent data (contains private keys)
+data/
+
+# Cursor
+.cursor/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+*.SECURE
+.env.backup
+# Compiled binaries
+cpp-bot/poly-trader-cpp
+cpp-bot/poly-trader-directional
+*.o
+*.a
+*.so

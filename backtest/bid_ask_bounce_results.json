@@ -1,0 +1,26 @@
+{
+  "strategy": "Bid-Ask Bounce Scalper",
+  "config": {
+    "profit_target_cents": 0.015,
+    "stop_loss_cents": 0.02,
+    "max_hold_sec": 60,
+    "min_spread": 0.02,
+    "max_spread": 0.1,
+    "shares_per_trade": 10
+  },
+  "results": {
+    "total_windows": 2134,
+    "trades": 267798,
+    "trades_per_day": 12047.14526710403,
+    "win_rate": 0.9461721148029485,
+    "total_pnl": 23791.45914452347,
+    "max_drawdown": 0.0,
+    "profit_factor": 5.3193953699593886
+  },
+  "exit_breakdown": {
+    "profit_target": 253383,
+    "stop_loss": 14407,
+    "timeout": 8,
+    "window_end": 0
+  }
+}

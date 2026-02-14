@@ -1,0 +1,9 @@
+{
+  "windows_analyzed": 1829,
+  "up_outcomes": 915,
+  "down_outcomes": 914,
+  "tradeable_windows": 1829,
+  "model_accuracy": 0.58,
+  "estimated_win_rate": 0.58,
+  "timestamp": "2026-01-08T19:04:34.149262"
+}

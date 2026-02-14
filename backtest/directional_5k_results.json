@@ -1,0 +1,42 @@
+{
+  "num_trades": 5000,
+  "initial_capital_usd": 1000.0,
+  "total_pnl_usd": 11877.09,
+  "return_pct": 1187.71,
+  "win_rate_pct": 54.56,
+  "profit_factor": 1.24,
+  "max_drawdown_usd": 974.79,
+  "max_drawdown_pct": 55.34,
+  "avg_win_usd": 22.67,
+  "avg_loss_usd": -21.99,
+  "gross_profit_usd": 61844.1,
+  "gross_loss_usd": 49967.01,
+  "total_fees_usd": 5149.6,
+  "exit_type_counts": {
+    "STOP_LOSS": 1739,
+    "RESOLVE_WIN": 791,
+    "PROFIT_TAKE": 1937,
+    "RESOLVE_LOSS": 533
+  },
+  "avg_prob_at_entry_wins": 0.499,
+  "avg_prob_at_entry_losses": 0.505,
+  "params": {
+    "max_bet_usd": 50.0,
+    "profit_take_pct": 0.15,
+    "stop_loss_pct": 0.25,
+    "entry_price_range": [
+      0.25,
+      0.7
+    ],
+    "fee_bps": 100
+  },
+  "seed": 42,
+  "timestamp": "2026-02-12T17:29:25.877155Z",
+  "multi_seed_returns_pct": [
+    1187.71,
+    1394.45,
+    1111.35,
+    429.3,
+    631.99
+  ]
+}

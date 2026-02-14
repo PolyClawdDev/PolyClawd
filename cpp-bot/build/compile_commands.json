@@ -1,0 +1,182 @@
+[
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/main.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/main.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/main.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/engine/trading_engine.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/trading_engine.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/trading_engine.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/engine/trading_engine.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/api/api_server.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/api/api_server.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/api/api_server.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/api/api_server.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/database/database.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/database/database.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/database/database.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/database/database.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/database/async_writer.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/database/async_writer.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/database/async_writer.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/database/async_writer.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/engine/dump_detector.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/dump_detector.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/dump_detector.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/engine/dump_detector.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/engine/dca_manager.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/dca_manager.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/dca_manager.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/engine/dca_manager.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/network/polymarket_client.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/polymarket_client.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/polymarket_client.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/network/polymarket_client.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/network/native_order_executor.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/native_order_executor.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/native_order_executor.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/network/native_order_executor.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/network/websocket_client.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/websocket_client.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/websocket_client.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/network/websocket_client.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/network/ws_server.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/ws_server.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/ws_server.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/network/ws_server.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/utils/logger.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/logger.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/logger.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/utils/logger.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/utils/keccak.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/keccak.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/keccak.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/utils/keccak.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O2 -o CMakeFiles/poly-trader-cpp.dir/src/utils/eip712.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/eip712.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/eip712.cpp",
+  "output": "CMakeFiles/poly-trader-cpp.dir/src/utils/eip712.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/main_directional.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/main_directional.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/main_directional.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/main_directional.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/engine/directional_engine_v2.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/directional_engine_v2.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/directional_engine_v2.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/engine/directional_engine_v2.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/engine/trading_engine.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/trading_engine.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/trading_engine.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/engine/trading_engine.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/network/binance_ws.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/binance_ws.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/binance_ws.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/network/binance_ws.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/api/api_server.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/api/api_server.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/api/api_server.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/api/api_server.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/database/database.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/database/database.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/database/database.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/database/database.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/database/async_writer.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/database/async_writer.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/database/async_writer.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/database/async_writer.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/engine/dump_detector.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/dump_detector.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/dump_detector.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/engine/dump_detector.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/engine/dca_manager.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/dca_manager.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/engine/dca_manager.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/engine/dca_manager.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/network/polymarket_client.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/polymarket_client.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/polymarket_client.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/network/polymarket_client.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/network/native_order_executor.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/native_order_executor.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/native_order_executor.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/network/native_order_executor.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/network/websocket_client.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/websocket_client.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/websocket_client.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/network/websocket_client.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/network/ws_server.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/ws_server.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/network/ws_server.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/network/ws_server.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/utils/logger.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/logger.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/logger.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/utils/logger.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/utils/keccak.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/keccak.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/keccak.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/utils/keccak.cpp.o"
+},
+{
+  "directory": "/Users/dani/Desktop/POLY TRADER/cpp-bot/build",
+  "command": "/usr/bin/c++ -DNDEBUG -I\"/Users/dani/Desktop/POLY TRADER/cpp-bot/include\" -I/opt/homebrew/include -isystem /opt/homebrew/include/postgresql@14 -isystem /opt/homebrew/include/postgresql@14/server -isystem /opt/homebrew/Cellar/openssl@3/3.6.0/include -std=gnu++17 -Wall -Wextra -O3 -o CMakeFiles/poly-trader-directional.dir/src/utils/eip712.cpp.o -c \"/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/eip712.cpp\"",
+  "file": "/Users/dani/Desktop/POLY TRADER/cpp-bot/src/utils/eip712.cpp",
+  "output": "CMakeFiles/poly-trader-directional.dir/src/utils/eip712.cpp.o"
+}
+]

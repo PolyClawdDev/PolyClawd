@@ -1,0 +1,14 @@
+{
+  "config": {
+    "hedge_trigger": 0.3,
+    "winner_threshold": 0.75,
+    "loser_threshold": 0.3
+  },
+  "results": {
+    "trades": 7538,
+    "win_rate": 0.9204032899973468,
+    "total_pnl": 307946.5727538834,
+    "hedges_placed": 431,
+    "hedges_profitable": 419
+  }
+}

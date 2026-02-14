@@ -1,0 +1,145 @@
+tunnel: da0f84ad-5679-4b53-8476-f9e4bf3aaecf
+credentials-file: /home/ec2-user/.cloudflared/da0f84ad-5679-4b53-8476-f9e4bf3aaecf.json
+
+ingress:
+  # SOL WebSocket endpoints (port 3005, 3006)
+  - hostname: polyclawd.dev
+    path: /ws-sol
+    service: http://localhost:3005
+    originRequest:
+      noTLSVerify: true
+  
+  - hostname: polyclawd.dev
+    path: /ws-orderbook-sol
+    service: http://localhost:3006
+    originRequest:
+      noTLSVerify: true
+
+  # BTC WebSocket endpoints (port 3002, 3003)
+  - hostname: polyclawd.dev
+    path: /ws-orderbook
+    service: http://localhost:3003
+    originRequest:
+      noTLSVerify: true
+  
+  - hostname: polyclawd.dev
+    path: /ws
+    service: http://localhost:3002
+    originRequest:
+      noTLSVerify: true
+  
+  # Dashboard API endpoints (Next.js) - MUST come before C++ bot APIs
+  - hostname: polyclawd.dev
+    path: /api/chat
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+  
+  # SOL API proxy (via Next.js) - MUST come before /api/*
+  - hostname: polyclawd.dev
+    path: /api/sol/*
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+
+  # Gamma API proxy (via Next.js) - for market depth
+  - hostname: polyclawd.dev
+    path: /api/gamma
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+  
+  # Dangerous endpoints routed through Next.js (which calls localhost internally)
+  - hostname: polyclawd.dev
+    path: /api/command
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+  
+  - hostname: polyclawd.dev
+    path: /api/trading-mode
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+  
+  - hostname: polyclawd.dev
+    path: /api/redeem
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+  
+  # Polymarket API routes -> Next.js
+  - hostname: polyclawd.dev
+    path: /api/polymarket/*
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+
+  # OpenClaw API routes -> Next.js
+  - hostname: polyclawd.dev
+    path: /api/openclaw/*
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+
+  # Polyclawd API routes -> Next.js
+  - hostname: polyclawd.dev
+    path: /api/polyclawd/*
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+
+  # Agents API routes -> Next.js
+  - hostname: polyclawd.dev
+    path: /api/agents/*
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+
+  # Export + misc Next.js API routes
+  - hostname: polyclawd.dev
+    path: /api/export-trades-md
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+
+  - hostname: polyclawd.dev
+    path: /api/trades-24h
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+
+  - hostname: polyclawd.dev
+    path: /api/token-price
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+
+  # BTC Bot API endpoints (read-only endpoints - dangerous ones blocked by C++ code)
+  - hostname: polyclawd.dev
+    path: /api/*
+    service: http://localhost:3001
+    originRequest:
+      noTLSVerify: true
+  
+  # Dashboard (everything else) - Next.js
+  - hostname: polyclawd.dev
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+      disableChunkedEncoding: false
+  
+  # Subdomains
+  - hostname: ws.polyclawd.dev
+    service: http://localhost:3003
+    originRequest:
+      noTLSVerify: true
+  
+  - hostname: www.polyclawd.dev
+    service: http://localhost:3000
+    originRequest:
+      noTLSVerify: true
+      disableChunkedEncoding: false
+  
+  # Catch-all
+  - service: http_status:404

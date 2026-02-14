@@ -1,0 +1,16 @@
+{
+  "config": {
+    "min_prob": 0.6,
+    "max_price": 0.35,
+    "min_edge": 100,
+    "stop_loss": 0.3,
+    "partial_take": 0.15,
+    "full_take": 0.3
+  },
+  "results": {
+    "trades": 310,
+    "win_rate": 0.5935483870967742,
+    "total_pnl": 5518.198303734423,
+    "max_drawdown": 669.8708974677184
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "config": {
+    "min_prob": 0.6,
+    "min_price": 0.25,
+    "max_price": 0.4,
+    "stop_loss_pct": 0.3,
+    "max_hold_sec": 180,
+    "min_edge_bps": 100
+  },
+  "results": {
+    "total_trades": 0,
+    "win_rate": 0,
+    "total_pnl": 0.0,
+    "final_balance": 1000.0,
+    "max_drawdown": 0.0,
+    "return_pct": 0.0,
+    "profit_factor": 0
+  },
+  "timestamp": "2026-01-08T22:11:43.577793"
+}

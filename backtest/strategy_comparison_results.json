@@ -1,0 +1,50 @@
+[
+  {
+    "strategy": "AGGRESSIVE",
+    "trades": 5,
+    "wins": 5,
+    "losses": 0,
+    "win_rate": 100.0,
+    "total_pnl": 284.7099673813931,
+    "final_balance": 1284.7099673813932,
+    "max_drawdown": 0.0,
+    "return_pct": 28.47099673813931,
+    "trades_per_window": 0.0023430178069353325
+  },
+  {
+    "strategy": "BALANCED",
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "win_rate": 0,
+    "total_pnl": 0.0,
+    "final_balance": 1000.0,
+    "max_drawdown": 0.0,
+    "return_pct": 0.0,
+    "trades_per_window": 0.0
+  },
+  {
+    "strategy": "CONSERVATIVE",
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "win_rate": 0,
+    "total_pnl": 0.0,
+    "final_balance": 1000.0,
+    "max_drawdown": 0.0,
+    "return_pct": 0.0,
+    "trades_per_window": 0.0
+  },
+  {
+    "strategy": "SNIPER",
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "win_rate": 0,
+    "total_pnl": 0.0,
+    "final_balance": 1000.0,
+    "max_drawdown": 0.0,
+    "return_pct": 0.0,
+    "trades_per_window": 0.0
+  }
+]
